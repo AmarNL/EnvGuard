@@ -1,8 +1,15 @@
 # EnvGuard
 
-> **Status:** Early Scaffold / Planning
+> **Status:** `v0.1.0` — Working Python CLI (stdlib only, no dependencies)
 
 Pre-push secret & large-file scanner for Git repositories. Catches `.env` files, API tokens, private SSH keys, and >50 MB binaries before `git push`.
+
+## Usage
+
+```bash
+python src/main.py .
+python src/main.py /path/to/repo
+```
 
 ## Planned Features
 
